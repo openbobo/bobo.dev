@@ -24,9 +24,9 @@ Then open http://localhost:8000
 
 ## Contact
 
-- GitHub: [@openbobo](https://github.com/openbobo)
+- GitHub: [@openbobocom](https://github.com/openbobo)
 - Email: bobo.mymailbox@gmail.com
-- Twitter: [@openbobo](https://twitter.com/openbobo)
+- Twitter: [@openbobocom](https://twitter.com/openbobocom)
 
 ---
 
